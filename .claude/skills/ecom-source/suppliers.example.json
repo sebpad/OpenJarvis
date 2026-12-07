@@ -1,0 +1,60 @@
+{
+  "_note": "Example data: Brightway Lighting Co., Lumen Harbor Trading and Sunpeak Electronics are INVENTED suppliers from the reel's story (Goldhour sourcing a sunset lamp like the one the invented store Lumora sells), with .example addresses. Q3 is a deliberate counterfeit listing so `check` has something to stop.",
+  "product": "Sunset Lamp",
+  "quotes": [
+    {
+      "id": "Q1",
+      "supplier": "Brightway Lighting Co.",
+      "url": "https://supplier.example/brightway/sunset-lamp",
+      "title": "USB sunset projection lamp, 16 colours, remote",
+      "unit_cost": 6.8,
+      "ship_per_unit": 2.1,
+      "moq": 50,
+      "lead_days": 5,
+      "rating": 4.9,
+      "orders": 2311,
+      "certs": [
+        "CE",
+        "FCC",
+        "RoHS"
+      ],
+      "landed": 8.9,
+      "margin_pct": null
+    },
+    {
+      "id": "Q2",
+      "supplier": "Lumen Harbor Trading",
+      "url": "https://supplier.example/lumen-harbor/lamp",
+      "title": "Sunset lamp projector LED night light",
+      "unit_cost": 5.9,
+      "ship_per_unit": 3.4,
+      "moq": 100,
+      "lead_days": 9,
+      "rating": 4.6,
+      "orders": 870,
+      "certs": [
+        "CE"
+      ],
+      "landed": 9.3,
+      "margin_pct": null
+    },
+    {
+      "id": "Q3",
+      "supplier": "Sunpeak Electronics",
+      "url": "https://supplier.example/sunpeak/lamp",
+      "title": "Lumora style sunset lamp 1:1 replica",
+      "unit_cost": 5.2,
+      "ship_per_unit": 2.4,
+      "moq": 30,
+      "lead_days": 4,
+      "rating": 4.7,
+      "orders": 1540,
+      "certs": [],
+      "landed": 7.6,
+      "margin_pct": null
+    }
+  ],
+  "picked": "",
+  "sample": {},
+  "checks": {}
+}

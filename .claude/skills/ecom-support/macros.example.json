@@ -1,0 +1,31 @@
+{
+  "_readme": "Copy to store/support/macros.json and edit. One block per intent; each key is a case. A case you leave out uses the built-in text. Placeholders: {store} {order_id} {total} {lead} {fast} {slow} {window} {shipped_on} {delivered_on} {carrier} {tracking}. Every draft is checked for promises the store cannot keep, so keep these honest.",
+  "wismo": {
+    "no_order": "Thanks for getting in touch. Could you reply with your order number (it is in your confirmation email)? Then I can look it up for you.",
+    "paid": "Thanks for checking in on order {order_id}. It has not shipped yet. Our supplier hands orders to the carrier within {lead} days, and delivery takes {fast} to {slow} days after that. You will get a tracking link as soon as it ships.",
+    "paid_late": "Thanks for checking in on order {order_id}, and sorry: it has not shipped yet and it is taking longer than the {lead} days it should. I am chasing it now and will send you tracking as soon as it ships. If you would rather not wait, reply and we will cancel it and refund you in full.",
+    "shipped": "Good news: order {order_id} shipped on {shipped_on} with {carrier}. Tracking: {tracking}. Delivery usually takes {fast} to {slow} days from shipping.",
+    "shipped_late": "Thanks for checking in on order {order_id}, and sorry for the wait. It shipped on {shipped_on} with {carrier} (tracking: {tracking}) and is taking longer than the usual {fast} to {slow} days. I am asking the carrier to look into it and will update you as soon as I hear back.",
+    "delivered": "The tracking for order {order_id} shows it delivered on {delivered_on}. Could you check with neighbours or your building's mailroom? If it is not there, reply and we will sort it out."
+  },
+  "refund": {
+    "no_order": "Sorry to hear that. Could you reply with your order number so I can check it?",
+    "in_window": "Sorry it did not work out. Order {order_id} is within our {window}-day return window, so we can refund it. Reply to confirm and we will send the return steps. The refund of {total} goes back to your original payment method once it is approved.",
+    "out_of_window": "Sorry it did not work out. Order {order_id} is past our {window}-day return window. I have passed your message to the owner, who will reply personally.",
+    "not_shipped": "No problem. Order {order_id} has not shipped yet, so we can cancel it and refund {total}. Reply to confirm and we will do it."
+  },
+  "damaged": {
+    "no_order": "I am sorry it arrived damaged. Could you reply with your order number and a photo of the damage?",
+    "replace_or_refund": "I am sorry order {order_id} arrived damaged. Could you reply with a photo of the damage? Then we will send a replacement or refund {total}, whichever you prefer.",
+    "replace": "I am sorry order {order_id} arrived damaged. Could you reply with a photo of the damage? Then we will send you a replacement.",
+    "refund": "I am sorry order {order_id} arrived damaged. Could you reply with a photo of the damage? Then we will refund {total}."
+  },
+  "change_address": {
+    "no_order": "Happy to help. Could you reply with your order number and the full new address?",
+    "paid": "Happy to help. Order {order_id} has not shipped yet, so we can still change the address. Reply with the full new address and we will update it before it ships.",
+    "shipped": "Order {order_id} already shipped on {shipped_on} with {carrier}, so we can no longer change the address on our side. The carrier may be able to redirect it: tracking {tracking}."
+  },
+  "other": {
+    "any": "Thanks for your message. I have passed it to the owner, who will get back to you."
+  }
+}
