@@ -1,0 +1,9 @@
+{
+  "_readme": "Example config (Goldhour is example data). Copy to store/config.json in your project and edit. Every ecom-* skill reads it. Leave a key out and the tool uses its default.",
+  "store": {"name": "Goldhour", "domain": "goldhour.co", "currency": "USD"},
+  "niche": {"keywords": ["home decor", "lighting", "gifts"], "price_band": [20, 80], "avoid": ["supplements", "skincare claims", "kids toys"]},
+  "budget": {"monthly_cap": 500, "sample_cap": 60},
+  "pricing": {"target_margin_pct": 60, "payment_fee_pct": 2.9, "payment_fee_fixed": 0.30, "charm": true},
+  "ship": {"supplier_lead_days": 5, "transit_days": [7, 12], "late_after_days": 18, "free_shipping_over": 0},
+  "growth": {"posthog_project": "", "posthog_host": "https://us.posthog.com", "min_visitors_per_variant": 500, "win_probability": 0.95}
+}

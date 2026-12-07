@@ -1,0 +1,54 @@
+{
+  "_note": "Example data in the shape of PostHog's ExperimentQueryResponse (baseline + variant_results with key, number_of_samples, sum, sum_squares; schema-general.ts in github.com/PostHog/posthog). One response per metric. Invented numbers for the reel's example store.",
+  "name": "Product page v2",
+  "conversion": {
+    "kind": "ExperimentQuery",
+    "baseline": {
+      "key": "control",
+      "number_of_samples": 4200,
+      "sum": 210,
+      "sum_squares": 210
+    },
+    "variant_results": [
+      {
+        "key": "free-shipping",
+        "number_of_samples": 4200,
+        "sum": 273,
+        "sum_squares": 273,
+        "method": "bayesian"
+      },
+      {
+        "key": "video-hero",
+        "number_of_samples": 4200,
+        "sum": 214,
+        "sum_squares": 214,
+        "method": "bayesian"
+      }
+    ]
+  },
+  "revenue": {
+    "kind": "ExperimentQuery",
+    "baseline": {
+      "key": "control",
+      "number_of_samples": 4200,
+      "sum": 12348,
+      "sum_squares": 806736
+    },
+    "variant_results": [
+      {
+        "key": "free-shipping",
+        "number_of_samples": 4200,
+        "sum": 17248,
+        "sum_squares": 1224510,
+        "method": "bayesian"
+      },
+      {
+        "key": "video-hero",
+        "number_of_samples": 4200,
+        "sum": 12691,
+        "sum_squares": 837949,
+        "method": "bayesian"
+      }
+    ]
+  }
+}

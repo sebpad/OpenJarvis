@@ -1,0 +1,91 @@
+{
+  "_note": "Example data: Lumora, Pawsy, Frostie, Driftly and Nestbloom are INVENTED stores from the reel's story, with .example addresses. Copy to store/viral.json only to try the tool; replace with real candidates and real source links.",
+  "updated": "2026-12-06",
+  "candidates": [
+    {
+      "store": "Lumora",
+      "url": "https://lumora.example",
+      "product": "Sunset Lamp",
+      "evidence": {
+        "views": 41200000,
+        "views_source": "https://video.example/lumora/sunset-lamp",
+        "ad_count": 148,
+        "est_monthly_revenue": 612000.0,
+        "revenue_source": "https://estimates.example/lumora",
+        "first_seen": "2026-10-11",
+        "price": 49.0
+      },
+      "score": null,
+      "why": [],
+      "note": ""
+    },
+    {
+      "store": "Pawsy",
+      "url": "https://pawsy.example",
+      "product": "Self-cleaning pet brush",
+      "evidence": {
+        "views": 28700000,
+        "views_source": "https://video.example/pawsy/brush",
+        "ad_count": 96,
+        "est_monthly_revenue": 388000.0,
+        "revenue_source": "https://estimates.example/pawsy",
+        "first_seen": "2026-09-20",
+        "price": 34.0
+      },
+      "score": null,
+      "why": [],
+      "note": ""
+    },
+    {
+      "store": "Frostie",
+      "url": "https://frostie.example",
+      "product": "Ice face roller",
+      "evidence": {
+        "views": 19400000,
+        "views_source": "https://video.example/frostie/roller",
+        "ad_count": 61,
+        "est_monthly_revenue": 241000.0,
+        "revenue_source": "https://estimates.example/frostie",
+        "first_seen": "2026-08-30",
+        "price": 29.0
+      },
+      "score": null,
+      "why": [],
+      "note": ""
+    },
+    {
+      "store": "Driftly",
+      "url": "https://driftly.example",
+      "product": "Cloud slides",
+      "evidence": {
+        "views": 16900000,
+        "views_source": "https://video.example/driftly/slides",
+        "ad_count": 40,
+        "est_monthly_revenue": 203000.0,
+        "revenue_source": "https://estimates.example/driftly",
+        "first_seen": "2026-07-15",
+        "price": 39.0
+      },
+      "score": null,
+      "why": [],
+      "note": ""
+    },
+    {
+      "store": "Nestbloom",
+      "url": "https://nestbloom.example",
+      "product": "Mini waffle maker",
+      "evidence": {
+        "views": 12300000,
+        "views_source": "https://video.example/nestbloom/waffle",
+        "ad_count": 22,
+        "est_monthly_revenue": null,
+        "revenue_source": "",
+        "first_seen": "2026-06-01",
+        "price": 24.0
+      },
+      "score": null,
+      "why": [],
+      "note": ""
+    }
+  ]
+}

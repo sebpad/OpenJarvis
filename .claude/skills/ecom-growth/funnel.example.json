@@ -1,0 +1,49 @@
+{
+  "_note": "Example data in the shape of a PostHog FunnelsQuery response (results, one object per step: https://posthog.com/docs/api/queries). The counts are invented for the reel's example store.",
+  "results": [
+    {
+      "action_id": "viewed_product",
+      "name": "viewed_product",
+      "custom_name": "Viewed product",
+      "order": 0,
+      "type": "events",
+      "count": 12840,
+      "people": [],
+      "average_conversion_time": null,
+      "median_conversion_time": null
+    },
+    {
+      "action_id": "added_to_cart",
+      "name": "added_to_cart",
+      "custom_name": "Added to cart",
+      "order": 1,
+      "type": "events",
+      "count": 5264,
+      "people": [],
+      "average_conversion_time": 96.4,
+      "median_conversion_time": 41.0
+    },
+    {
+      "action_id": "started_checkout",
+      "name": "started_checkout",
+      "custom_name": "Started checkout",
+      "order": 2,
+      "type": "events",
+      "count": 2953,
+      "people": [],
+      "average_conversion_time": 131.9,
+      "median_conversion_time": 58.0
+    },
+    {
+      "action_id": "purchased",
+      "name": "purchased",
+      "custom_name": "Purchased",
+      "order": 3,
+      "type": "events",
+      "count": 771,
+      "people": [],
+      "average_conversion_time": 204.2,
+      "median_conversion_time": 112.0
+    }
+  ]
+}
